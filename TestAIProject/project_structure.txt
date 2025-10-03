@@ -1,0 +1,13 @@
+README.md
+tests/
+  ├── conftest/
+  │   └── __init__.py      # Pytest fixtures and configuration
+  ├── test_main_page.py    # Main page tests
+  └── ...
+pages/
+  ├── base_page.py         # Base page object with common methods
+  ├── main_page.py         # Main page object with page-specific methods
+  └── ...
+utils/                     # Utility functions and helpers
+playwright.config.py       # Playwright configuration
+pytest.ini                 # Pytest configuration
